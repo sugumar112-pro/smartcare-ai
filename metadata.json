@@ -1,0 +1,6 @@
+{
+  "name": "SMARTCARE AI",
+  "description": "Autonomous AI business employee that resolves customer support, orders, returns, sales leads, and proactive operations with verified execution.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
